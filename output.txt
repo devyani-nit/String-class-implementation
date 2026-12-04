@@ -1,0 +1,60 @@
+vector@ubuntu:~/CPP/Miniproject_1$ c++ String_project.cpp
+vector@ubuntu:~/CPP/Miniproject_1$ ./a.out
+
+Original Strings
+s1 = Hello
+s2 = World
+
+After strcpy
+World
+
+After strncpy
+Wor
+
+strcmp result = -15
+Strings are not same
+
+strncmp result = -15
+Strings are not same
+
+After strcat
+HelloWorld
+
+After strncat
+HelloWor
+
+After strrev
+olleH
+
+After strupr
+HELLO
+
+After strlwr
+hello
+
+After strchr
+ello
+
+After strrchr
+ello
+
+After strstr
+Substring Found
+
+String length = 5
+
+Character at index 0 = H
+
+After assignment operator
+Hello
+
+After addition operator
+HelloWorld
+
+Comparison Operators
+s1 > s2  : 0
+s1 < s2  : 1
+s1 >= s2 : 0
+s1 <= s2 : 1
+s1 == s2 : 0
+s1 != s2 : 1
